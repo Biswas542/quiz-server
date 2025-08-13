@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan Foundation Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <span>Section 1</span>
+                <span>Part 1</span>
+            </div>
+            <div class="header-center">
+                <span>Time Remaining</span>
+                <span id="timer"><i class="fas fa-clock"></i> 00:00:00</span>
+            </div>
+            <div class="header-right">
+                <button class="finish-btn" id="finish-btn">Finish Section</button>
+            </div>
+        </div>
+
+        <div class="test-info">
+            <div class="test-title">Japan Foundation Test</div>
+            <div class="candidate-info">Candidate: <span id="candidate-name">101</span></div>
+        </div>
+
+        <div class="main-content">
+            <div class="question-navigation" id="question-navigation-btns">
+                </div>
+            
+            <div class="question-area">
+                <div class="question-prompt">
+                    <p>Question <span id="current-question-number">1</span>: Read the following passage and answer the question?</p>
+                    
+                </div>
+
+                <div class="language-options">
+                    <button class="language-btn">➡ Your Language 1</button><br>
+                    <button class="language-btn">➡ Your Language 2</button>
+                </div>
+
+                <div id="questions-container">
+                    </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-buttons">
+                <button id="prev-btn">Previous</button>
+                <button id="next-btn">Next</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

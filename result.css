@@ -1,0 +1,128 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column; /* Changed to column to handle large answer sheet */
+    justify-content: center;
+    align-items: center;
+}
+
+.result-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 500px;
+    flex-shrink: 0;
+}
+
+.result-container h2 {
+    color: #004d40;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.result-container p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#final-score {
+    font-size: 72px;
+    font-weight: bold;
+    color: #00796b;
+}
+
+#result-status {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.pass {
+    color: #00796b;
+}
+
+.fail {
+    color: #d32f2f;
+}
+
+#topper-message {
+    font-size: 24px;
+    font-weight: bold;
+    color: #004d40;
+    margin-top: 10px;
+}
+
+#answer-sheet-btn,
+#restart-btn,
+#logout-btn { /* Added #logout-btn */
+    background-color: #00796b;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+#answer-sheet-btn {
+    background-color: #004d40;
+}
+
+#logout-btn {
+    background-color: #616161; /* A neutral color for Logout */
+}
+
+#answer-sheet-container {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 800px;
+    overflow-y: auto;
+    max-height: 80vh;
+}
+
+.answer-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.answer-item:last-child {
+    border-bottom: none;
+}
+
+.answer-item h4 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.answer-item p {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.correct-answer {
+    color: #00796b;
+    font-weight: bold;
+}
+
+.user-answer {
+    font-weight: bold;
+}
+
+.incorrect {
+    color: #d32f2f;
+}
